@@ -1,0 +1,16 @@
+{
+    "name": "MiMieDMVC.Unity",
+    "rootNamespace": "MiMieDMVC.Unity",
+    "references": [
+        "MiMieDMVC"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
